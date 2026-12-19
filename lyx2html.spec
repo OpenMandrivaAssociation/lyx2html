@@ -1,7 +1,7 @@
 Summary: Simple lyx to html converter
 Name:    lyx2html
 Version: 0.2
-Release: 11
+Release: 12
 Source0: %{name}-%{version}.tar.bz2
 Patch:	%{name}-makefile.patch
 License: GPL
@@ -20,7 +20,7 @@ might even segfault on you.
 
 %prep
 %setup
-%patch -p0
+%patch 0 -p0
 
 %build
 %make
